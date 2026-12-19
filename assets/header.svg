@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img">
+<title>Formxlity | Industrial IoT and Python</title>
+<desc>Electric motor A01 and a command that starts a temperature simulation.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091626"/><stop offset="1" stop-color="#0b2647"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#117291" stop-opacity=".6"/><stop offset="1" stop-color="#123d60" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#70bcdf"/><stop offset=".3" stop-color="#215f89"/><stop offset=".72" stop-color="#112f50"/><stop offset="1" stop-color="#164873"/></linearGradient>
+  <linearGradient id="dark" x2="0" y2="1"><stop stop-color="#29668b"/><stop offset=".35" stop-color="#0b3553"/><stop offset=".84" stop-color="#071827"/><stop offset="1" stop-color="#133657"/></linearGradient>
+  <linearGradient id="face" x2=".7" y2="1"><stop stop-color="#427ea0"/><stop offset="1" stop-color="#0c2c4a"/></linearGradient>
+  <linearGradient id="shaft" x2="0" y2="1"><stop stop-color="#f6a557"/><stop offset=".25" stop-color="#ffdf95"/><stop offset=".6" stop-color="#d47e37"/><stop offset="1" stop-color="#854329"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#5ccbee" opacity=".2"/></pattern>
+  <linearGradient id="fade"><stop stop-color="#000"/><stop offset=".6" stop-color="#fff"/></linearGradient>
+  <mask id="gridmask"><rect x="480" width="720" height="368" fill="url(#fade)"/></mask>
+  <clipPath id="shell"><rect width="1200" height="368" rx="26"/></clipPath>
+  <clipPath id="types"><path d="M0 -40h480v56H0Z" class="reveal"/></clipPath>
+  <style>
+    .reveal{animation:reveal 3.2s steps(28,end) .25s backwards}
+    .cursor{animation:move 3.2s steps(28,end) .25s backwards, blink 1s steps(2,end) 5}
+    @keyframes reveal{from{transform:translateX(-480px)}to{transform:translateX(0)}}
+    @keyframes move{from{transform:translateX(-480px)}to{transform:translateX(0)}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.reveal,.cursor{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#shell)">
+<rect width="1200" height="368" fill="url(#bg)"/>
+<ellipse cx="924" cy="173" rx="361" ry="304" fill="url(#glow)"/>
+<rect x="480" width="720" height="368" fill="url(#grid)" mask="url(#gridmask)"/>
+<g stroke="#5ccbe9" fill="none">
+<circle cx="904" cy="182" r="161" opacity=".28" stroke-dasharray="2 5"/>
+<circle cx="904" cy="182" r="194" opacity=".16"/>
+<path d="M630 252l512 -137M680 68h96l33 33M1150 304h-80l-30 -30" stroke-dasharray="5 6" opacity=".66"/>
+<path d="M657 68h13m-6.5 -6.5v13M1134 52h13m-6.5 -6.5v13M670 310h13m-6.5 -6.5v13" stroke-width="2"/>
+</g>
+
+<g transform="translate(923,181) rotate(-15)" stroke-linejoin="round">
+  <path d="M-102 60H95L124 118H-90L-136 106Z" fill="#103a59" stroke="#68bcdf" stroke-width="2"/>
+  <path d="M-136 106H76L124 118H-90ZM-90 118V129H124V118" fill="#09263e" stroke="#3f90bc" stroke-width="2"/>
+  <path d="M-64 60L-42 105H-11L-32 60M40 60L62 105H92L70 60" fill="url(#face)" stroke="#5ba2c9" stroke-width="2"/>
+  <path d="M66 -79 H127 a41.08 79 0 0 1 0 158 H66 Z" fill="url(#dark)" stroke="#59c1e0" stroke-width="1.2"/>
+  <ellipse cx="123" cy="0" rx="41" ry="79" fill="none" stroke="#33759f" stroke-width="1.3"/>
+<ellipse cx="117" cy="0" rx="41" ry="79" fill="none" stroke="#33759f" stroke-width="1.3"/>
+<ellipse cx="111" cy="0" rx="41" ry="79" fill="none" stroke="#33759f" stroke-width="1.3"/>
+<ellipse cx="105" cy="0" rx="41" ry="79" fill="none" stroke="#33759f" stroke-width="1.3"/>
+<ellipse cx="99" cy="0" rx="41" ry="79" fill="none" stroke="#33759f" stroke-width="1.3"/>
+  <path d="M68 -91 H92 a47.32 91 0 0 1 0 182 H68 Z" fill="url(#metal)" stroke="#59c1e0" stroke-width="1.2"/>
+  <ellipse cx="68" cy="0" rx="47" ry="91" fill="url(#face)" stroke="#53bee6" stroke-width="1"/>
+  <path d="M-92 -89 H65 a46.28 89 0 0 1 0 178 H-92 Z" fill="url(#dark)" stroke="#59c1e0" stroke-width="1.2"/>
+  <path d="M-87 90h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#19608b"/><path d="M-86 86h162" stroke="#4385ac" stroke-width="1.35"/>
+<path d="M-78 85h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#19608b"/><path d="M-77 81h162" stroke="#4385ac" stroke-width="1.35"/>
+<path d="M-70 76h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#19608b"/><path d="M-69 72h162" stroke="#4385ac" stroke-width="1.35"/>
+<path d="M-63 65h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#19608b"/><path d="M-62 61h162" stroke="#4385ac" stroke-width="1.35"/>
+<path d="M-57 51h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#19608b"/><path d="M-56 47h162" stroke="#4385ac" stroke-width="1.35"/>
+<path d="M-53 35h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#19608b"/><path d="M-52 31h162" stroke="#4385ac" stroke-width="1.35"/>
+<path d="M-50 18h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#19608b"/><path d="M-49 14h162" stroke="#4385ac" stroke-width="1.35"/>
+<path d="M-49 0h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-48 -4h162" stroke="#90ddf8" stroke-width="1.35"/>
+<path d="M-50 -18h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-49 -22h162" stroke="#90ddf8" stroke-width="1.35"/>
+<path d="M-53 -35h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-52 -39h162" stroke="#90ddf8" stroke-width="1.35"/>
+<path d="M-57 -51h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-56 -55h162" stroke="#90ddf8" stroke-width="1.35"/>
+<path d="M-63 -65h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-62 -69h162" stroke="#90ddf8" stroke-width="1.35"/>
+<path d="M-70 -76h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-69 -80h162" stroke="#90ddf8" stroke-width="1.35"/>
+<path d="M-78 -85h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-77 -89h162" stroke="#90ddf8" stroke-width="1.35"/>
+<path d="M-87 -90h162l5 -4h-166Z" stroke="#3286b0" stroke-width="1" fill="#3888ab"/><path d="M-86 -94h162" stroke="#90ddf8" stroke-width="1.35"/>
+  <path d="M-36 -41V-106L-2 -120H63V-58L35 -41Z" stroke="#6dc7ef" fill="#133951" stroke-width="2"/>
+  <path d="M-36 -106H32L63 -120H-2Z" fill="#41799c" stroke="#aae7fa"/>
+  <path d="M32 -106V-42L63 -58V-120Z" fill="#19466a" stroke="#77b4dd"/>
+  <path d="M-36 -96H32L63 -110" fill="none" stroke="#539eca" stroke-width="2"/>
+  <rect x="-24" y="-83" width="42" height="23" rx="3" fill="#071d30" stroke="#39648d"/>
+  <path d="M-19 -71H-9L-5 -77L1 -65L6 -71H13" stroke="#57efcd" fill="none" stroke-width="2.4"/>
+  <path d="M-114 -98 H-92 a50.96 98 0 0 1 0 196 H-114 Z" fill="url(#metal)" stroke="#59c1e0" stroke-width="1.2"/>
+  <ellipse cx="-114" cy="0" rx="51" ry="98" fill="url(#face)" stroke="#a1d9f2" stroke-width="2"/>
+  <ellipse cx="-114" cy="0" rx="46" ry="90" fill="#0a2036" stroke="#236990" stroke-width="2"/>
+  <ellipse cx="-101" cy="75" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-81" cy="46" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-73" cy="0" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-81" cy="-46" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-101" cy="-75" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-127" cy="-75" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-147" cy="-46" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-155" cy="0" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-147" cy="46" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+<ellipse cx="-127" cy="75" rx="2.6" ry="4.2" fill="#77afd6" stroke="#9de6ff" stroke-width="1"/>
+  <ellipse cx="-114" cy="0" rx="36" ry="69" fill="#143a54" stroke="#68e6d4" stroke-width="2"/>
+  <ellipse cx="-114" cy="0" rx="32" ry="62" fill="url(#dark)" stroke="#32759a" stroke-width="2"/>
+  <path d="M-133 -45 H-114 a23.400000000000002 45 0 0 1 0 90 H-133 Z" fill="url(#metal)" stroke="#59c1e0" stroke-width="1.2"/>
+  <ellipse cx="-133" cy="0" rx="24" ry="45" fill="url(#face)" stroke="#78c1e5" stroke-width="1.6"/>
+  <ellipse cx="-133" cy="0" rx="17" ry="33" fill="#091c31" stroke="#63eccd" stroke-width="3"/>
+  <path d="M-199 -19 H-133 a9.88 19 0 0 1 0 38 H-199 Z" fill="url(#shaft)" stroke="#ffd795" stroke-width="1.2"/>
+  <ellipse cx="-199" cy="0" rx="10" ry="19" fill="#b56135" stroke="#ffe5ad" stroke-width="1.5"/>
+  <ellipse cx="-199" cy="0" rx="4" ry="8" fill="#552d25" stroke="#ffb957" stroke-width="1"/>
+  <path d="M-198 -11H-144" stroke="#fff9cb" stroke-width="2.5"/>
+</g>
+<g font-family="Consolas, monospace" fill="#7ef2d7">
+<circle cx="73" cy="78" r="7"/><text x="96" y="85" font-size="21" letter-spacing="3.6">INDUSTRIAL IoT</text>
+<text x="61" y="207" font-size="110" font-weight="700" font-family="Segoe UI, Arial, sans-serif" letter-spacing="-4" fill="#f3f9ff">Formxlity<tspan fill="#61efd4">.</tspan></text>
+<text x="68" y="290" font-size="30">$</text>
+<g transform="translate(104,290)">
+<text font-size="28" textLength="480" lengthAdjust="spacingAndGlyphs" clip-path="url(#types)" fill="#c4dcf4">python monitor.py --simulate</text>
+<rect class="cursor" x="483" y="-24" width="12" height="28" fill="#69ecd0"/>
+</g>
+<text x="1094" y="294" font-size="21" letter-spacing="2">A01</text>
+</g></g></svg>
