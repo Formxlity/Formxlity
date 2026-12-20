@@ -1,6 +1,6 @@
 ![Formxlity · 工业互联网与 Python 自动化，模拟电机 A01](assets/header.svg)
 
-你好，我是 **Formxlity**，一名工业互联网应用专业的学生。我喜欢用 Python 做自动化，也对 AI 感兴趣。最近在练习把电机温度读数变成一份能看懂的巡检报告。
+你好，我是 **Formxlity**，一名工业互联网应用专业的学生。我喜欢用 Python 做自动化，也对 AI 感兴趣。最近在做两个小项目，一个整理电脑里的文件，一个模拟电机测温。
 
 <p>
   <img src="assets/python.svg" height="29" alt="Python">
@@ -9,7 +9,15 @@
   <img src="assets/excel.svg" height="29" alt="Excel">
 </p>
 
-## 精选项目 · [MotorCheck](https://github.com/Formxlity/Industrial-Temperature-Monitor)
+## 精选项目
+
+### [AutoToolbox · 文件工具箱](https://github.com/Formxlity/AutoToolbox)
+
+实验笔记、读数表格和截图混在一起时，可以先预览分类结果，再按类型生成副本。工具也能批量改名，找出名字不同、内容相同的文件。原件保留，所有操作都在本地完成。
+
+[试用 7 个示例文件](https://github.com/Formxlity/AutoToolbox#先用示例试一次) ・ [查看文件处理逻辑](https://github.com/Formxlity/AutoToolbox/blob/main/toolbox.py)
+
+### [MotorCheck · 电机温度监测](https://github.com/Formxlity/Industrial-Temperature-Monitor)
 
 **采样 10 次，程序怎么处理了 55 条记录？** 我把遍历历史数据的循环放进了采样循环，每次读到新温度，都把前面的数据又算了一遍。改完之后，每次只处理一条新读数，采样结束再导出 Excel。
 
@@ -23,6 +31,6 @@
 
 | 加入 GitHub | 公开仓库 | 主要语言 |
 | :--- | :--- | :--- |
-| 2026 年 12 月 | [3 个](https://github.com/Formxlity?tab=repositories) | [Python](https://github.com/Formxlity?tab=repositories&language=python) |
+| 2026 年 12 月 | [4 个](https://github.com/Formxlity?tab=repositories) | [Python](https://github.com/Formxlity?tab=repositories&language=python) |
 
-<sub>统计日期为 2026 年 12 月 19 日，包含本主页仓库。</sub>
+<sub>统计日期为 2026 年 12 月 20 日，包含本主页仓库。</sub>
