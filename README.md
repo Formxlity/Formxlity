@@ -1,8 +1,8 @@
 ![Formxlity · 工业互联网与 Python 自动化，模拟电机 A01](assets/header.svg)
 
-你好，我是 **Formxlity**，一名工业互联网应用专业的学生。我喜欢用 Python 做自动化，也对 AI 感兴趣。最近在做两个小项目，一个整理电脑里的文件，一个模拟电机测温。
+你好，我是 **Formxlity**，一名工业互联网应用专业的学生。我喜欢用 Python 做自动化，也对 AI 感兴趣。我把日常遇到的小麻烦做成 Windows 工具，也在练习用模拟数据监测电机温度。
 
-I study industrial IoT and build Python tools for file management and simulated sensor data. [AutoToolbox in English](https://github.com/Formxlity/AutoToolbox/blob/main/README.en.md) · [MotorCheck in English](https://github.com/Formxlity/Industrial-Temperature-Monitor/blob/main/README.en.md)
+I study industrial IoT and build tools for local file sharing, automation and sensor monitoring. [AutoToolbox in English](https://github.com/Formxlity/AutoToolbox/blob/main/README.en.md) · [MotorCheck in English](https://github.com/Formxlity/Industrial-Temperature-Monitor/blob/main/README.en.md)
 
 <p>
   <img src="assets/python.svg" height="29" alt="Python">
@@ -12,6 +12,14 @@ I study industrial IoT and build Python tools for file management and simulated 
 </p>
 
 ## 精选项目
+
+### [AirDropX · 手机电脑互传](https://github.com/Formxlity/AirDropX)
+
+手机扫一下电脑上的二维码，核对配对码后就能互传文件和文字。我用 Python 写了 Windows 客户端，手机端直接用浏览器打开。请在可信的私人网络上使用，传输使用明文 HTTP。
+
+**[下载 Windows x64 版](https://github.com/Formxlity/AirDropX/releases/latest/download/AirDropX.exe)** · [15 秒操作图解](https://github.com/Formxlity/AirDropX/releases/latest/download/AirDropX-guide.mp4) · [English](https://github.com/Formxlity/AirDropX/blob/main/README.en.md)
+
+[![AirDropX 扫码互传操作示意](https://raw.githubusercontent.com/Formxlity/AirDropX/main/docs/guide.svg)](https://github.com/Formxlity/AirDropX)
 
 ### [AutoToolbox · 文件工具箱](https://github.com/Formxlity/AutoToolbox)
 
@@ -35,6 +43,7 @@ I study industrial IoT and build Python tools for file management and simulated 
 
 | 项目 | 最近提交 | 发布情况 |
 | --- | --- | --- |
+| [AirDropX](https://github.com/Formxlity/AirDropX) | [![AirDropX 最近提交](https://img.shields.io/github/last-commit/Formxlity/AirDropX?label=AirDropX&color=235a88&style=flat-square)](https://github.com/Formxlity/AirDropX/commits/main/) | [![Windows 最新版](https://img.shields.io/github/v/release/Formxlity/AirDropX?label=Windows&color=14786d&style=flat-square)](https://github.com/Formxlity/AirDropX/releases/latest) |
 | [AutoToolbox](https://github.com/Formxlity/AutoToolbox) | [![AutoToolbox 最近提交](https://img.shields.io/github/last-commit/Formxlity/AutoToolbox?label=AutoToolbox&color=235a88&style=flat-square)](https://github.com/Formxlity/AutoToolbox/commits/main/) | [![Windows 最新版](https://img.shields.io/github/v/release/Formxlity/AutoToolbox?label=Windows&color=14786d&style=flat-square)](https://github.com/Formxlity/AutoToolbox/releases/latest) |
 | [MotorCheck](https://github.com/Formxlity/Industrial-Temperature-Monitor) | [![MotorCheck 最近提交](https://img.shields.io/github/last-commit/Formxlity/Industrial-Temperature-Monitor?label=MotorCheck&color=235a88&style=flat-square)](https://github.com/Formxlity/Industrial-Temperature-Monitor/commits/main/) | [运行 Python 示例](https://github.com/Formxlity/Industrial-Temperature-Monitor#运行第一条曲线) |
 
